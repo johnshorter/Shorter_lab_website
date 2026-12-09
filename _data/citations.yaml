@@ -1,5 +1,91 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: pubmed:43113770
+  title: Multi-ancestry genome-wide association study of adolescent-onset depression.
+  authors:
+  - Poppy Z Grimes
+  - Brittany L Mitchell
+  - Katherine N Thompson
+  - Jodi T Thomas
+  - Qingkun Deng
+  - Xueyi Shen
+  - Jareth C Wolfe
+  - Ang Li
+  - Robyn E Wootton
+  - Daniel E Adkins
+  - Saranya Arirangan
+  - Elham Assary
+  - Chris Chatzinakos
+  - Charlotte A Dennison
+  - Arvid Harder
+  - Swathi Hassan Gangaraju
+  - Andreas Jangmo
+  - Yeongmi Jeong
+  - Siim Kurvits
+  - Qingqin S Li
+  - Ehsan Motazedi
+  - Joonas Naamanka
+  - Thuy-Dung Nguyen
+  - Laurence N Nisbet
+  - Ilja M Nolte
+  - Vanessa K Ota
+  - "Jo\xEBlle A Pasman"
+  - Mina Shahisavandi
+  - Amy Shakeshaft
+  - John R Shorter
+  - Chloe Slaney
+  - Carol A Wang
+  - Uxue Zubizarreta-Arruti
+  - Silvia Alemany
+  - Ole A Andreassen
+  - Helga Ask
+  - Sintia I Belangero
+  - Rosa Bosch
+  - Gerome Breen
+  - Rodrigo A Bressan
+  - Alfonso Buil
+  - Enda M Byrne
+  - Miquel Casas
+  - William E Copeland
+  - Thalia C Eley
+  - Laurie J Hannigan
+  - Catharina A Hartman
+  - Alexandra Havdahl
+  - Ian B Hickie
+  - Golam M Khandaker
+  - Kelli Lehto
+  - Hermine Maes
+  - Nicholas G Martin
+  - Alexander Neumann
+  - Albertine J Oldehinkel
+  - Hong Pan
+  - Pedro M Pan
+  - Craig E Pennell
+  - Roseann E Peterson
+  - Alina Rodriguez
+  - Giovanni A Salum
+  - Martin Tesli
+  - Tanja G M Vrijkotte
+  - Robbee Wedow
+  - Andrew J O Whitehouse
+  - Andrew M McIntosh
+  - Anita Thapar
+  - Henrik Larsson
+  - Christel M Middeldorp
+  - Mark J Adams
+  - Yi Lu
+  - Heather C Whalley
+  - Alex S F Kwong
+  publisher: Nature genetics
+  date: '2026-11-30'
+  link: https://www.ncbi.nlm.nih.gov/pubmed/43113770
+  image: images/journals/nature-genetics.png
+  description: Depression that begins in adolescence is partly heritable. In more
+    than 100,000 people with adolescent-onset depression and 450,000 controls of diverse
+    ancestries, we found genetic regions linked to it, many of them different from
+    those for depression in general, along with genetic links to early puberty.
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1001/jamapsychiatry.2026.2712
   title: Population-Level Implications of Parental Similarity for the Prevalence and
     Heritability of Psychiatric Disorders
@@ -90,88 +176,6 @@
     found distinct genetic architectures for early-onset and late-onset depression,
     which points to partly different biology depending on the age when depression
     begins.
-  plugin: sources.py
-  file: sources.yaml
-- id: pubmed:41040734
-  title: Genome-wide association study of adolescent-onset depression.
-  authors:
-  - Poppy Z Grimes
-  - Brittany L Mitchell
-  - Katherine N Thompson
-  - Qingkun Deng
-  - Xueyi Shen
-  - Jareth C Wolfe
-  - Jodi T Thomas
-  - Robyn E Wootton
-  - Daniel E Adkins
-  - Saranya Arirangan
-  - Elham Assary
-  - Chris Chatzinakos
-  - Charlotte A Dennison
-  - Swathi Hassan Gangaraju
-  - Andreas Jangmo
-  - Yeongmi Jeong
-  - Siim Kurvits
-  - Qingqin S Li
-  - Ehsan Motazedi
-  - Joonas Naamanka
-  - Thuy-Dung Nguyen
-  - Ilja M Nolte
-  - Vanessa K Ota
-  - "Jo\xEBlle A Pasman"
-  - Mina Shahisavandi
-  - Amy Shakeshaft
-  - John R Shorter
-  - Chloe Slaney
-  - Martin Tesli
-  - Carol A Wang
-  - Uxue Zubizarreta-Arruti
-  - Silvia Alemany
-  - Ole A Andreassen
-  - Helga Ask
-  - Sintia I Belangero
-  - Rosa Bosch
-  - Gerome Breen
-  - Rodrigo A Bressan
-  - Alfonso Buil
-  - Enda M Byrne
-  - Miquel Casas
-  - William E Copeland
-  - Thalia C Eley
-  - Laurie J Hannigan
-  - Catharina A Hartman
-  - Alexandra Havdahl
-  - Ian B Hickie
-  - Golam M Khandaker
-  - Kelli Lehto
-  - Hermine Maes
-  - Nicholas G Martin
-  - Alexander Neumann
-  - Albertine J Oldehinkel
-  - Pedro M Pan
-  - Hong Pan
-  - Craig E Pennell
-  - Roseann E Peterson
-  - Alina Rodriguez
-  - Giovanni A Salum
-  - Tanja Gm Vrijkotte
-  - Robbee Wedow
-  - Andrew Jo Whitehouse
-  - Anita Thapar
-  - Henrik Larsson
-  - Christel M Middeldorp
-  - Andrew McIntosh
-  - Mark J Adams
-  - Yi Lu
-  - Heather C Whalley
-  - Alex Sf Kwong
-  publisher: 'medRxiv : the preprint server for health sciences'
-  date: '2025-09-26'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/41040734
-  image: images/journals/medrxiv.png
-  description: '**Accepted in *Nature Genetics* (2026).** A multi-ancestry genome-wide
-    association study of depression that begins in adolescence. This entry links to
-    the preprint until the journal version is published.'
   plugin: sources.py
   file: sources.yaml
 - id: pubmed:40962829
