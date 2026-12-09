@@ -13,6 +13,11 @@
 
 # --- 2026 ---
 
+# Nature Genetics: Multi-ancestry genome-wide association study of adolescent-onset depression
+- id: pubmed:43113770
+  image: images/journals/nature-genetics.png
+  description: Depression that begins in adolescence is partly heritable. In more than 100,000 people with adolescent-onset depression and 450,000 controls of diverse ancestries, we found genetic regions linked to it, many of them different from those for depression in general, along with genetic links to early puberty.
+
 # JAMA Psychiatry: Population-level implications of parental similarity for psychiatric disorders
 - id: doi:10.1001/jamapsychiatry.2026.2712
   image: images/journals/jama-psychiatry.png
@@ -29,11 +34,6 @@
 - id: pubmed:41233554
   image: images/journals/nature-genetics.png
   description: Depression that starts early in life and depression that starts later are partly different at the genetic level. Our genome-wide association analyses found distinct genetic architectures for early-onset and late-onset depression, which points to partly different biology depending on the age when depression begins.
-
-# medRxiv : the preprint server for health sciences: Genome-wide association study of adolescent-onset depression.
-- id: pubmed:41040734
-  image: images/journals/medrxiv.png
-  description: "**Accepted in *Nature Genetics* (2026).** A multi-ancestry genome-wide association study of depression that begins in adolescence. This entry links to the preprint until the journal version is published."
 
 # Molecular psychiatry: Associations of polygenic risk scores for major depression and depr...
 - id: pubmed:40962829
