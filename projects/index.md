@@ -34,9 +34,3 @@ Read about some of our current and past projects.
 ## Resources & tutorials
 
 {% include list.html component="card" data="projects" filter="group == 'resources'" style="small" %}
-
-{% include section.html %}
-
-## In progress
-
-{% include list.html component="card" data="projects" filter="group == 'in-progress'" style="small" %}

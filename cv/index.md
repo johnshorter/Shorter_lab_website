@@ -44,11 +44,12 @@ Department of Science and Environment, Roskilde University · PandemiX Center
 
 ## Teaching
 
-- **Bioinformatics**, MSc Health Science. 5 ECTS, sole responsibility, ~40 students/semester (2023–present)
-- **Applied Data Science & Visualization**, MSc Health Science. 5 ECTS, sole responsibility, ~50 students (2023–present)
-- **Basic Course 1: Empirical Data**, BSc Natural Science, International (English) and Danish programmes. 5 ECTS, course responsible, 4 lectures in each, >60 students per course (2026)
-- **Genetics**, BSc Biology. 5 ECTS, 6 lectures, ~80 students/semester (2023–present)
-- **Theory of Natural Science / Human Biology & Evolution**, BSc, multiple courses (2023–present)
+- **Bioinformatics**, MSc Health Science. 5 ECTS, sole teacher and course responsible, ~40 students/semester (2023–present)
+- **Applied Data Science & Visualization**, MSc Health Science. 5 ECTS, sole teacher and course responsible, ~50 students (2023–present)
+- **Basic Course 1: Empirical Data**, BSc Natural Science, International (English) and Danish programmes. 5 ECTS, course responsible, 4 lectures in each, >60 students per course (2026–present)
+- **Genetics**, BSc Biology. 5 ECTS, course responsible, 6 lectures, ~80 students/semester (2023–present)
+- **Basic Course 3: Theory of Natural Science**, BSc Natural Science, International (English) and Danish programmes (2023–2026)
+- **Human Biology & Evolution**, BSc Seminar Course in Molecular Health Science, 1 lecture (2023–present)
 - **Nutrition Biology**, BSc Seminar Course in Molecular Health Science, 1 lecture (2024–present)
 - **Living in the Anthropocene: Analysis, Critique, Action**, BSc Social Science (elective), 1 lecture (2026)
 - **PhD Research Dissemination: Visualize Your Research**, Roskilde University (2024–present)
@@ -57,15 +58,15 @@ Department of Science and Environment, Roskilde University · PandemiX Center
 
 ## Supervision & mentoring
 
-- **PhD:** Jonatan Langer (2025–present)
-- **MSc:** Karina Jensen, epilepsy medications and personalized medicine (2026–present); Carlos Habib, RNA-seq analysis of seizure sensitivity (2026–present); Esraa Ayad Al-Meshaiki (2025)
+- **PhD:** Jonatan Langer, mathematical modeling of thyroid disorders (2025–present)
+- **MSc:** Karina Jensen, epilepsy medications and personalized medicine (2026–present); Carlos Habib, RNA-seq analysis of seizure sensitivity (2026–present); Christina Kirkvåg, estrogen receptor signaling and gene expression in cancer (2026); Esraa Ayad Al-Meshaiki, pharmacogenetics of CYP2C19 and clopidogrel (2025)
 - **Erasmus (BSc thesis):** Itxaso Alonso Rodríguez, University of Barcelona (2025)
-- Project-group supervisor for 15 groups (60+ students) at RUC since 2022, across the International Bachelor's programme. Mentor, Danish Data Science Academy (DDSA) Mentoring Programme.
+- Project-group supervisor for 17 groups (66+ students) at RUC since 2022, across the International Bachelor's programme. Mentor, Danish Data Science Academy (DDSA) Mentoring Programme.
 
 ## Professional service & memberships
 
-- Board member, Danish Society for Personalized Medicine (2026–present)
-- Panel member, DDSA Young Academy (2024–present)
+- Board member, Danish Society for Personalized Medicine (2026–2028)
+- Panel member, DDSA Young Academy (2024–2026)
 - Lead organizer, workshop *Taking a Seat at the Table: Leadership & CV Workshop*, D3A Conference (2026)
 - Co-organizer, workshop *From Classroom to Career: Data Science Degrees & Early Career Opportunities*, D3A Conference (2024)
 - Member: Danish Data Science Academy; Nordic and European Societies of Human Genetics (NSHG, ESHG)
@@ -89,7 +90,7 @@ Department of Science and Environment, Roskilde University · PandemiX Center
 
 ## Publications
 
-24 peer-reviewed articles (13 as first or co-first author), plus 1 accepted in *Nature Genetics*; over 1,300 citations; h-index 18, i10-index 19 (Google Scholar, October 2026).
+25 peer-reviewed articles (13 as first or co-first author); over 1,300 citations; h-index 18, i10-index 19 (Google Scholar, October 2026).
 
 {%
   include button.html

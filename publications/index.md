@@ -18,6 +18,8 @@ I believe that all research should be open and freely accessible to everyone. Pl
 
 ## Highlighted
 
+{% include citation.html lookup="pubmed:43113770" style="rich" %}
+
 {% include citation.html lookup="Genome-wide association analyses identify distinct genetic architectures for early-onset and late-onset depression." style="rich" %}
 
 {% include section.html %}

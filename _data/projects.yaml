@@ -9,6 +9,13 @@
   description: A collaboration led by John Shorter at Roskilde University with researchers across four Nordic countries, showing that early- and late-onset depression have partly distinct genetic architectures.
   repo:
 
+- title: Genome-wide association study of adolescent-onset depression
+  subtitle: Published in Nature Genetics (2026)
+  group: depression
+  link: https://doi.org/10.1038/s41588-026-02849-8
+  description: A multi-ancestry genome-wide association study of depression that begins in adolescence, with more than 100,000 cases. Many of the genes it points to differ from those for depression in general.
+  repo:
+
 - title: Thyroid function and early-onset depression
   subtitle: A bidirectional Mendelian randomization study
   group: depression
@@ -52,12 +59,4 @@
   group: resources
   link: https://github.com/johnshorter/NSHG-PM2023
   description: A detailed guide on using the Polygenic Score Catalog and building polygenic risk scores with LDpred2.
-  repo:
-
-# ── In progress ────────────────────────────────────────────────────────────
-- title: Genome-wide association study of adolescent-onset depression
-  subtitle: In press at Nature Genetics
-  group: in-progress
-  link: https://www.medrxiv.org/content/10.1101/2025.09.26.25335972
-  description: A genome-wide association study of adolescent-onset depression, accepted at Nature Genetics (preprint on medRxiv).
   repo:
